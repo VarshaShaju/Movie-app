@@ -1,4 +1,4 @@
-const API_KEY = "ec9a090636ea04ea18db7a566035777d";
+const API_KEY = import.meta.env.VITE_API_KEY;
 const BASE_URL = "https://api.themoviedb.org/3";
 
 import type { Movie } from "../types/movie";
